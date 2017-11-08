@@ -1,5 +1,5 @@
 - [x] **POST** `/user` &mdash; Create a new user account
-- [ ] **GET** `/user` &mdash; Get information about the current user
+- [x] **GET** `/user` &mdash; Get information about the current user
 - [ ] **PUT** `/user` &mdash; Update user information
 - [ ] **DELETE** `/user` &mdash; Permanently delete the current user account
 - [x] **POST** `/user/authenticate` &mdash; Retrieve a token for an authenticated user
