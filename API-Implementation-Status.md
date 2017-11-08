@@ -6,8 +6,8 @@
 
 ---
 
-- [ ] **GET** `/planner` &mdash; Get a list of planners the user owns
-- [ ] **POST** `/planner` &mdash; Create a new planner
+- [x] **GET** `/planner` &mdash; Get a list of planners the user owns
+- [x] **POST** `/planner` &mdash; Create a new planner
 - [ ] **GET** `/planner/:id` &mdash; Get information about selected planner
 - [ ] **PUT** `/planner/:id` &mdash; Modify information or settings of selected planner
 - [ ] **DELETE** `/planner/:id` &mdash; Permanently delete selected planner and its contents
