@@ -43,8 +43,8 @@
 
 ---
 
-- [ ] **GET** `/labels` &mdash; Get a list of all labels for the current user
-- [ ] **POST** `/label` &mdash; Create a new label
-- [ ] **GET** `/label/:id` &mdash; Get information of single label
+- [x] **GET** `/label` &mdash; Get a list of all labels for the current user
+- [x] **POST** `/label` &mdash; Create a new label
+- [x] **GET** `/label/:id` &mdash; Get information of single label
 - [ ] **PUT** `/label/:id` &mdash; Modify specified label
 - [ ] **DELETE** `/label/:id` &mdash; Permanently delete specified label
