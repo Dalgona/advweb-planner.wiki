@@ -36,8 +36,8 @@
 
 ---
 
-- [ ] **POST** `/todo-list/:id/item` &mdash; Append an item to specified to-do list
-- [ ] **GET** `/todo-item/:id` &mdash; Get information of single to-do list item
+- [x] **POST** `/todo-list/:id/item` &mdash; Append an item to specified to-do list
+- [x] **GET** `/todo-item/:id` &mdash; Get information of single to-do list item
 - [ ] **PUT** `/todo-item/:id` &mdash; Modify information of specified to-do list item
 - [ ] **DELETE** `/todo-item/:id` &mdash; Permanently delete specified to-do list item
 
