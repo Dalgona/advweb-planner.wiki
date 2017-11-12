@@ -31,7 +31,7 @@
 - [x] **GET** `/planner/:id/todo-list` &mdash; Get a list of all to-do lists in specified planner
 - [x] **POST** `/planner/:id/todo-list` &mdash; Create a new empty to-do list
 - [x] **GET** `/todo-list/:id` &mdash; Get information of single to-do list (with complete list of to-do list items)
-- [ ] **PUT** `/todo-list/:id` &mdash; Modify information of specified to-do list
+- [x] **PUT** `/todo-list/:id` &mdash; Modify information of specified to-do list
 - [x] **DELETE** `/todo-list/:id` &mdash; Permanently delete selected to-do list
 
 ---
