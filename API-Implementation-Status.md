@@ -14,10 +14,10 @@
 
 ---
 
-- [ ] **GET** `/planner/:id/schedules`
-- [ ] **GET** `/planner/:id/schedules/:year`
-- [ ] **GET** `/planner/:id/schedules/:year/:month`
-- [ ] **GET** `/planner/:id/schedules/:year/:month/:day`
+- [ ] **GET** `/planner/:id/schedule`
+- [ ] **GET** `/planner/:id/schedule/:year`
+- [ ] **GET** `/planner/:id/schedule/:year/:month`
+- [ ] **GET** `/planner/:id/schedule/:year/:month/:day`
 
 ---
 
