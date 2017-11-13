@@ -14,14 +14,14 @@
 
 ---
 
-- [ ] **GET** `/planner/:id/schedule`
-- [ ] **GET** `/planner/:id/schedule/:year`
-- [ ] **GET** `/planner/:id/schedule/:year/:month`
-- [ ] **GET** `/planner/:id/schedule/:year/:month/:day`
+- [x] **GET** `/planner/:id/schedule`
+- [x] **GET** `/planner/:id/schedule/:year`
+- [x] **GET** `/planner/:id/schedule/:year/:month`
+- [x] **GET** `/planner/:id/schedule/:year/:month/:day`
 
 ---
 
-- [ ] **POST** `/planner/:id/schedule` &mdash; Create a new schedule in selected planner
+- [x] **POST** `/planner/:id/schedule` &mdash; Create a new schedule in selected planner
 - [ ] **GET** `/schedule/:id` &mdash; Get information of single schedule
 - [ ] **PUT** `/schedule/:id` &mdash; Modify selected schedule
 - [ ] **DELETE** `/schedule/:id` &mdash; Permanently delete selected schedule
