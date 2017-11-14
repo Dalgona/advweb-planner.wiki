@@ -22,9 +22,9 @@
 ---
 
 - [x] **POST** `/planner/:id/schedule` &mdash; Create a new schedule in selected planner
-- [ ] **GET** `/schedule/:id` &mdash; Get information of single schedule
-- [ ] **PUT** `/schedule/:id` &mdash; Modify selected schedule
-- [ ] **DELETE** `/schedule/:id` &mdash; Permanently delete selected schedule
+- [x] **GET** `/schedule/:id` &mdash; Get information of single schedule
+- [x] **PUT** `/schedule/:id` &mdash; Modify selected schedule
+- [x] **DELETE** `/schedule/:id` &mdash; Permanently delete selected schedule
 
 ---
 
