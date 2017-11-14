@@ -1,3 +1,5 @@
+:tada: :tada: :tada:
+
 - [x] **POST** `/user` &mdash; Create a new user account
 - [x] **GET** `/user` &mdash; Get information about the current user
 - [x] **PUT** `/user` &mdash; Update user information
